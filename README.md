@@ -1,20 +1,30 @@
-# Lardie Odontologia — site em HTML
+# Lardie Odontologia — site em Next.js
 
-Recriação do site https://lardieodontologia.com.br/ em um único arquivo HTML (`index.html`), sem dependências de build.
+Recriação do site https://lardieodontologia.com.br/ como projeto **Next.js** (App Router), publicado na Vercel em https://lardie-odontologia.vercel.app
 
-## Conteúdo
+## Estrutura
 
-- **Home**: hero, diferenciais, sobre a clínica, 6 especialidades (clínica geral, ortodontia, implantes, estética, próteses e endodontia), equipe, chamada para agendamento, galeria do espaço com vídeo, contato, Lardie Ponto e mapa.
-- **Tecnologia Lardie / Lardie Ponto**: vista interna acessível por `#tecnologia`.
-- **Política de Privacidade**: vista interna acessível por `#privacidade`.
+- `app/page.js` — home: hero, diferenciais, sobre, 6 especialidades, equipe, chamada para agendamento, galeria do espaço com vídeo, contato, Lardie Ponto e mapa.
+- `app/tecnologia-lardie/page.js` — página do Lardie Ponto.
+- `app/politica-privacidade/page.js` — política de privacidade.
+- `app/globals.css` — estilos do site.
+- `components/` — cabeçalho (com menu mobile), rodapé e animação de entrada ao rolar.
+- `public/assets/` — imagens e vídeo da clínica, servidos pelo próprio site.
 
 Agendamentos pelo WhatsApp (11) 95843-2800, com mensagem pré-preenchida por especialidade. Instagram: [@lardieodontologia](https://www.instagram.com/lardieodontologia/).
 
-## Como usar
+## Rodar localmente
 
-Abra o `index.html` no navegador ou publique a pasta em qualquer hospedagem estática (GitHub Pages, Vercel, Netlify etc.).
+```bash
+npm install
+npm run dev
+```
 
-As imagens e o vídeo ficam na pasta `assets/` deste repositório — o site não depende do domínio original para carregar a mídia.
+Depois abra http://localhost:3000
+
+## Publicação
+
+O projeto está ligado à Vercel: todo push na branch `main` republica o site automaticamente.
 
 ## Pendências de conteúdo
 
