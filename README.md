@@ -14,7 +14,7 @@ Agendamentos pelo WhatsApp (11) 95843-2800, com mensagem pré-preenchida por esp
 
 Abra o `index.html` no navegador ou publique a pasta em qualquer hospedagem estática (GitHub Pages, Vercel, Netlify etc.).
 
-As imagens e o vídeo são carregados do domínio original (`lardieodontologia.com.br/assets/…`). Para deixar o site independente, baixe esses arquivos para uma pasta `assets/` e troque os endereços no HTML.
+As imagens e o vídeo ficam na pasta `assets/` deste repositório — o site não depende do domínio original para carregar a mídia.
 
 ## Pendências de conteúdo
 
