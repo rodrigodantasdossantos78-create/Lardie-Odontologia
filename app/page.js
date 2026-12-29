@@ -37,9 +37,27 @@ export default function Page() {
   
   <section className="strip" aria-label="Diferenciais">
     <div className="container strip-in">
-      <div className="item"><strong>Atendimento humanizado</strong><span>Você no centro de cada cuidado</span></div>
-      <div className="item"><strong>Odontologia integrada</strong><span>Cuidados para diferentes necessidades</span></div>
-      <div className="item"><strong>Agendamento simples</strong><span>Fale com nossa equipe pelo WhatsApp</span></div>
+      <div className="item">
+        <span className="item-num">01</span>
+        <span className="item-ico" aria-hidden="true">♥</span>
+        <strong>Atendimento humanizado</strong>
+        <span className="item-txt">Você no centro de cada cuidado, com escuta e sem pressa.</span>
+        <a className="item-link" href="#sobre">Conheça a clínica <span aria-hidden="true">→</span></a>
+      </div>
+      <div className="item">
+        <span className="item-num">02</span>
+        <span className="item-ico" aria-hidden="true">✦</span>
+        <strong>Odontologia integrada</strong>
+        <span className="item-txt">Cuidados para diferentes necessidades, num plano só.</span>
+        <a className="item-link" href="#especialidades">Ver especialidades <span aria-hidden="true">→</span></a>
+      </div>
+      <div className="item">
+        <span className="item-num">03</span>
+        <span className="item-ico" aria-hidden="true">↗</span>
+        <strong>Agendamento simples</strong>
+        <span className="item-txt">Fale com nossa equipe pelo WhatsApp e escolha seu horário.</span>
+        <a className="item-link" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agendar agora <span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 
