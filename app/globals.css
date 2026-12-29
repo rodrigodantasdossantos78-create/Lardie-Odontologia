@@ -376,3 +376,9 @@ nav.main a:hover::after{transform:translateX(-50%) scale(1)}
   .faq-in{grid-template-columns:1fr;gap:32px}
   nav.main{top:64px;left:12px;right:12px}
 }
+
+/* Correções pós-conferência Render */
+header.site{background:rgba(242,248,244,.9)}
+.strip .item:nth-child(2) h3,.strip .item:nth-child(3) h3{color:#fff !important}
+.strip .item:nth-child(2) p,.strip .item:nth-child(3) p{color:rgba(233,244,239,.85) !important}
+.ink-canvas{filter:blur(4px) contrast(1.3) saturate(1.2)}
