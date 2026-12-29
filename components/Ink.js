@@ -23,9 +23,9 @@ export default function Ink() {
     let running = false;
     const blobs = [];
     const colors = [
-      [31, 122, 114], // teal
+      [14, 150, 138], // teal vivo
       [191, 224, 210], // menta
-      [217, 139, 174], // rosa
+      [232, 106, 146], // rosa forte
     ];
     let colorIndex = 0;
     let lastSpawn = 0;
@@ -47,10 +47,10 @@ export default function Ink() {
       blobs.push({
         x,
         y,
-        r: 26 + Math.random() * 30,
-        maxR: (90 + Math.random() * 90) * strength,
+        r: 13 + Math.random() * 17,
+        maxR: (42 + Math.random() * 38) * strength,
         life: 1,
-        decay: 0.008 + Math.random() * 0.008,
+        decay: 0.005 + Math.random() * 0.006,
         color,
         driftX: (Math.random() - 0.5) * 0.35,
         driftY: -0.15 - Math.random() * 0.3,
@@ -72,11 +72,11 @@ export default function Ink() {
         b.y += b.driftY;
         const grow = 1 - Math.pow(b.life, 2);
         const radius = b.r + (b.maxR - b.r) * grow;
-        const alpha = 0.34 * Math.sin(Math.PI * Math.min(1, b.life * 1.15));
+        const alpha = 0.62 * Math.sin(Math.PI * Math.min(1, b.life * 1.15));
         const [r, g, bl] = b.color;
         const grad = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, radius);
         grad.addColorStop(0, `rgba(${r},${g},${bl},${alpha})`);
-        grad.addColorStop(0.55, `rgba(${r},${g},${bl},${alpha * 0.45})`);
+        grad.addColorStop(0.68, `rgba(${r},${g},${bl},${alpha * 0.85})`);
         grad.addColorStop(1, `rgba(${r},${g},${bl},0)`);
         ctx.fillStyle = grad;
         ctx.beginPath();
@@ -114,7 +114,7 @@ export default function Ink() {
       const now = performance.now();
       const dist =
         lastX === null ? 999 : Math.hypot(x - lastX, y - lastY);
-      if (now - lastSpawn > 46 && dist > 14) {
+      if (now - lastSpawn > 28 && dist > 8) {
         spawn(x, y, Math.min(1.5, 0.7 + dist / 160));
         lastSpawn = now;
         lastX = x;
