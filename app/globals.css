@@ -446,3 +446,11 @@ body{color:var(--ink)}
 .strip .item-link:hover{text-decoration:underline}
 
 header.site{background:rgba(242,248,244,.96)}
+
+/* Logo de volta na navegação: fundo branco, detalhes verdes */
+header.site{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid rgba(31,122,114,.12)}
+.brand img{display:block;width:52px;height:40px;object-fit:contain}
+.brand .spark{color:var(--teal)}
+nav.main a::after{background:var(--teal)}
+.header-cta{background:var(--teal)}
+.header-cta:hover{background:var(--teal-dark)}
