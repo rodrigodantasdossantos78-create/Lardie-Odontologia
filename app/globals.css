@@ -329,3 +329,5 @@ footer.site{position:relative;overflow:hidden;padding-bottom:0;margin-top:14px}
 .ink-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 footer.site .footer-in,footer.site .footer-word{position:relative;z-index:1}
 .footer-word{background-image:radial-gradient(340px circle at var(--mx,50%) var(--my,120%),rgba(191,224,210,.75),rgba(217,139,174,.45) 45%,transparent 72%),linear-gradient(rgba(191,224,210,.13),rgba(191,224,210,.13));-webkit-background-clip:text;background-clip:text;color:transparent;transition:none}
+
+/* tinta interativa ativa */
