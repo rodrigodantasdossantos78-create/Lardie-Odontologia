@@ -454,3 +454,35 @@ header.site{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;bo
 nav.main a::after{background:var(--teal)}
 .header-cta{background:var(--teal)}
 .header-cta:hover{background:var(--teal-dark)}
+
+/* ============================================================
+   UI premium e profissional para odontologia (sem efeito mouse)
+   ============================================================ */
+body{background:#FAFCFB}
+h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:1em;color:var(--teal-dark);padding:0}
+.eyebrow{color:var(--teal-dark);letter-spacing:.24em}
+.eyebrow::before{background:var(--teal)}
+.brand .spark{display:none}
+.hero .hero-in{background:linear-gradient(155deg,#F4FAF7,#EAF4EF 60%,#E2EFE7);border-color:rgba(20,54,61,.08)}
+.hero .hero-in::after,.hero .hero-in::before,.cta::after,.inner-hero .container::after{display:none}
+.badge{border-color:rgba(20,54,61,.14);color:var(--petrol);font-weight:500}
+.btn{background:var(--petrol);letter-spacing:.01em}
+.btn:hover{background:var(--teal-dark);box-shadow:0 14px 30px rgba(20,54,61,.22)}
+.strip .item{background:#fff !important;border:1px solid rgba(20,54,61,.09)}
+.strip .item strong{color:var(--petrol) !important}
+.strip .item-txt{color:var(--ink) !important}
+.strip .item-num{color:rgba(31,122,114,.14) !important}
+.strip .item-ico{background:#EAF4EF !important;color:var(--teal-dark) !important;box-shadow:none}
+.strip .item-link{color:var(--teal-dark) !important}
+.specs{background:#F7FAF8}
+.contact{background:linear-gradient(160deg,#EDF5F0,#E4EFE8)}
+.spec,.member,.contact-card,.team-wide{border-color:rgba(20,54,61,.09);box-shadow:0 10px 30px rgba(20,54,61,.05)}
+.spec-tag{color:var(--petrol)}
+.accordion details[open] .acc-btn{background:#EAF4EF;color:var(--teal-dark)}
+.accordion .acc-btn{background:#F0F5F2;color:var(--teal-dark)}
+.cta{background:linear-gradient(150deg,#123A40,var(--petrol) 55%,#0F2E35)}
+.footer-word{background-image:none;color:rgba(191,224,210,.14);-webkit-background-clip:initial;background-clip:initial}
+.whats-float{background:var(--petrol)}
+.whats-float:hover{background:var(--teal-dark)}
+.mobile-bar a:first-child{background:var(--petrol)}
+::selection{background:#BFE0D2;color:var(--petrol)}
