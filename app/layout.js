@@ -1,11 +1,20 @@
 import "./globals.css";
 import Reveal from "../components/Reveal";
+import Floating from "../components/Floating";
 
 export const metadata = {
   title: "Lardie Odontologia | Seu sorriso em boas mãos",
   description:
     "Lardie Odontologia — odontologia com atenção, excelência e acolhimento no Jardim Vila Carrão, São Paulo.",
   icons: { icon: "/assets/logo-lardie.jpg" },
+  openGraph: {
+    title: "Lardie Odontologia | Seu sorriso em boas mãos",
+    description:
+      "Odontologia com atenção, excelência e acolhimento no Jardim Vila Carrão, São Paulo. Agende sua avaliação pelo WhatsApp.",
+    images: ["/assets/recepcao.jpg"],
+    locale: "pt_BR",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -22,6 +31,7 @@ export default function RootLayout({ children }) {
       <body>
         {children}
         <Reveal />
+        <Floating />
       </body>
     </html>
   );

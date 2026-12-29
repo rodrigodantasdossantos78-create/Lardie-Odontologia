@@ -1,3 +1,4 @@
+import LeadForm from "../components/LeadForm";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 
@@ -17,6 +18,7 @@ export default function Page() {
           <a className="btn" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agende sua avaliação <span aria-hidden="true">↗</span></a>
           <a className="text-link" href="#especialidades">Conheça nossos cuidados <span aria-hidden="true">↓</span></a>
         </div>
+        <div className="badges"><span className="badge">✦ Avaliação pelo WhatsApp</span><span className="badge">6 especialidades</span><span className="badge">Jardim Vila Carrão</span></div>
         <p className="hero-place"><span className="star" aria-hidden="true">✦</span> Jardim Vila Carrão · São Paulo</p>
       </div>
       <div className="hero-visual" aria-hidden="false">
@@ -24,6 +26,7 @@ export default function Page() {
         <div className="circle mintc" aria-hidden="true"></div>
         <figure className="hero-card" style={{margin: '0 auto'}}>
           <img src="/assets/logo-lardie.jpg" alt="Lardie Odontologia" />
+          <img loading="lazy" decoding="async" className="hero-photo" src="/assets/recepcao.jpg" alt="Recepção da Lardie Odontologia" />
           <figcaption>Excelência e cuidado<br /><strong>em cada sorriso.</strong></figcaption>
         </figure>
       </div>
@@ -65,7 +68,7 @@ export default function Page() {
       </div>
       <div className="spec-list">
         <article className="spec reveal">
-          <div className="spec-photo"><img src="/assets/atendimento.jpg" alt="Ambiente de atendimento odontológico da Lardie" loading="lazy" /><span className="spec-tag">Atendimento Lardie</span></div>
+          <div className="spec-photo"><img loading="lazy" decoding="async" src="/assets/atendimento.jpg" alt="Ambiente de atendimento odontológico da Lardie" loading="lazy" /><span className="spec-tag">Atendimento Lardie</span></div>
           <div className="spec-text">
             <p className="spec-num">01 / Cuidado integral</p>
             <h3>Clínica geral</h3>
@@ -74,7 +77,7 @@ export default function Page() {
           </div>
         </article>
         <article className="spec flip reveal">
-          <div className="spec-photo"><img src="/assets/identidade-clinica.jpg" alt="Detalhe do ambiente da clínica Lardie" loading="lazy" /><span className="spec-tag">Estrutura da clínica</span></div>
+          <div className="spec-photo"><img loading="lazy" decoding="async" src="/assets/identidade-clinica.jpg" alt="Detalhe do ambiente da clínica Lardie" loading="lazy" /><span className="spec-tag">Estrutura da clínica</span></div>
           <div className="spec-text">
             <p className="spec-num">02 / Alinhamento</p>
             <h3>Ortodontia</h3>
@@ -83,7 +86,7 @@ export default function Page() {
           </div>
         </article>
         <article className="spec reveal">
-          <div className="spec-photo"><img src="/assets/ambiente-detalhe.jpg" alt="Detalhe do espaço de atendimento da Lardie" loading="lazy" /><span className="spec-tag">Nosso espaço</span></div>
+          <div className="spec-photo"><img loading="lazy" decoding="async" src="/assets/ambiente-detalhe.jpg" alt="Detalhe do espaço de atendimento da Lardie" loading="lazy" /><span className="spec-tag">Nosso espaço</span></div>
           <div className="spec-text">
             <p className="spec-num">03 / Reabilitação</p>
             <h3>Implantes dentários</h3>
@@ -92,7 +95,7 @@ export default function Page() {
           </div>
         </article>
         <article className="spec flip reveal">
-          <div className="spec-photo"><img src="/assets/recepcao.jpg" alt="Recepção da Lardie Odontologia" loading="lazy" /><span className="spec-tag">Recepção Lardie</span></div>
+          <div className="spec-photo"><img loading="lazy" decoding="async" src="/assets/recepcao.jpg" alt="Recepção da Lardie Odontologia" loading="lazy" /><span className="spec-tag">Recepção Lardie</span></div>
           <div className="spec-text">
             <p className="spec-num">04 / Estética</p>
             <h3>Estética odontológica</h3>
@@ -101,7 +104,7 @@ export default function Page() {
           </div>
         </article>
         <article className="spec reveal">
-          <div className="spec-photo"><img src="/assets/equipe.jpg" alt="Equipe da Lardie Odontologia" loading="lazy" /><span className="spec-tag">Equipe Lardie</span></div>
+          <div className="spec-photo"><img loading="lazy" decoding="async" src="/assets/equipe.jpg" alt="Equipe da Lardie Odontologia" loading="lazy" /><span className="spec-tag">Equipe Lardie</span></div>
           <div className="spec-text">
             <p className="spec-num">05 / Reabilitação</p>
             <h3>Próteses dentárias</h3>
@@ -110,7 +113,7 @@ export default function Page() {
           </div>
         </article>
         <article className="spec flip reveal">
-          <div className="spec-photo"><img src="/assets/atendimento.jpg" alt="Profissional em ambiente clínico" loading="lazy" /><span className="spec-tag">Cuidado profissional</span></div>
+          <div className="spec-photo"><img loading="lazy" decoding="async" src="/assets/atendimento.jpg" alt="Profissional em ambiente clínico" loading="lazy" /><span className="spec-tag">Cuidado profissional</span></div>
           <div className="spec-text">
             <p className="spec-num">06 / Saúde bucal</p>
             <h3>Endodontia (tratamento de canal)</h3>
@@ -131,27 +134,16 @@ export default function Page() {
         <h2>Conheça nossa <em>equipe de dentistas.</em></h2>
         <p>Profissionais preparados para acolher você.</p>
       </div>
-      <div className="team-grid">
-        <article className="member reveal">
-          <div className="member-photo"><span className="plus" aria-hidden="true">+</span><span>Adicionar foto</span></div>
-          <div className="member-body"><h3>Nome do profissional</h3><p>CRO-UF: inserir registro</p><p>Especialidade(s) confirmada(s)</p>
-          <a className="text-link" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agendar consulta <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article className="member reveal">
-          <div className="member-photo"><span className="plus" aria-hidden="true">+</span><span>Adicionar foto</span></div>
-          <div className="member-body"><h3>Nome do profissional</h3><p>CRO-UF: inserir registro</p><p>Especialidade(s) confirmada(s)</p>
-          <a className="text-link" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agendar consulta <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article className="member reveal">
-          <div className="member-photo"><span className="plus" aria-hidden="true">+</span><span>Adicionar foto</span></div>
-          <div className="member-body"><h3>Nome do profissional</h3><p>CRO-UF: inserir registro</p><p>Especialidade(s) confirmada(s)</p>
-          <a className="text-link" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agendar consulta <span aria-hidden="true">↗</span></a></div>
-        </article>
-        <article className="member reveal">
-          <div className="member-photo"><span className="plus" aria-hidden="true">+</span><span>Adicionar foto</span></div>
-          <div className="member-body"><h3>Nome do profissional</h3><p>CRO-UF: inserir registro</p><p>Especialidade(s) confirmada(s)</p>
-          <a className="text-link" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agendar consulta <span aria-hidden="true">↗</span></a></div>
-        </article>
+      <div className="team-wide reveal">
+        <img loading="lazy" decoding="async" src="/assets/equipe.jpg" alt="Equipe da Lardie Odontologia" />
+        <div className="team-wide-body">
+          <h3>Uma equipe que conhece você pelo nome</h3>
+          <p>Na Lardie, o mesmo time acompanha seu tratamento do começo ao fim — sem você precisar repetir sua história a cada visita. Conheça a equipe e o dia a dia da clínica no nosso Instagram.</p>
+          <div className="hero-actions">
+            <a className="btn" href="https://www.instagram.com/lardieodontologia/" target="_blank" rel="noopener">Conhecer no Instagram ↗</a>
+            <a className="text-link" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agendar consulta ↓</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -191,7 +183,7 @@ export default function Page() {
       <p className="eyebrow">Vamos conversar?</p>
       <h2>Seu próximo sorriso <em style={{color: 'var(--mint-2)'}}>começa com uma conversa.</em></h2>
       <p>Entre em contato com a equipe Lardie e consulte os horários disponíveis.</p>
-      <a className="btn btn-white" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agendar pelo WhatsApp <span aria-hidden="true">↗</span></a>
+      <LeadForm />
     </div>
   </section>
 
@@ -205,14 +197,14 @@ export default function Page() {
       </div>
       <div className="gallery reveal">
         <figure className="gal-main" style={{margin: '0'}}>
-          <img src="/assets/recepcao.jpg" alt="Recepção da Lardie Odontologia" loading="lazy" />
+          <img loading="lazy" decoding="async" src="/assets/recepcao.jpg" alt="Recepção da Lardie Odontologia" loading="lazy" />
           <figcaption className="gal-cap">Recepção</figcaption>
         </figure>
         <div className="gal-grid">
-          <figure className="gal-item" style={{margin: '0'}}><img src="/assets/identidade-clinica.jpg" alt="Nosso espaço" loading="lazy" /><figcaption className="gal-cap">Nosso espaço</figcaption></figure>
-          <figure className="gal-item" style={{margin: '0'}}><img src="/assets/ambiente-detalhe.jpg" alt="Cuidado em cada detalhe" loading="lazy" /><figcaption className="gal-cap">Cuidado em cada detalhe</figcaption></figure>
-          <figure className="gal-item" style={{margin: '0'}}><img src="/assets/equipe.jpg" alt="Nossa equipe" loading="lazy" /><figcaption className="gal-cap">Nossa equipe</figcaption></figure>
-          <figure className="gal-item" style={{margin: '0'}}><img src="/assets/atendimento.jpg" alt="Atendimento odontológico" loading="lazy" /><figcaption className="gal-cap">Atendimento odontológico</figcaption></figure>
+          <figure className="gal-item" style={{margin: '0'}}><img loading="lazy" decoding="async" src="/assets/identidade-clinica.jpg" alt="Nosso espaço" loading="lazy" /><figcaption className="gal-cap">Nosso espaço</figcaption></figure>
+          <figure className="gal-item" style={{margin: '0'}}><img loading="lazy" decoding="async" src="/assets/ambiente-detalhe.jpg" alt="Cuidado em cada detalhe" loading="lazy" /><figcaption className="gal-cap">Cuidado em cada detalhe</figcaption></figure>
+          <figure className="gal-item" style={{margin: '0'}}><img loading="lazy" decoding="async" src="/assets/equipe.jpg" alt="Nossa equipe" loading="lazy" /><figcaption className="gal-cap">Nossa equipe</figcaption></figure>
+          <figure className="gal-item" style={{margin: '0'}}><img loading="lazy" decoding="async" src="/assets/atendimento.jpg" alt="Atendimento odontológico" loading="lazy" /><figcaption className="gal-cap">Atendimento odontológico</figcaption></figure>
         </div>
       </div>
       <div className="video-wrap reveal">
