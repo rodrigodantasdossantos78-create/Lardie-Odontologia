@@ -8,27 +8,26 @@ export default function Page() {
 <main id="conteudo">
   
   <section className="hero" id="inicio">
-    <div className="container hero-in">
-      <div>
-        <p className="eyebrow">Cuidado que transforma sorrisos</p>
+    <div className="hero-panel">
+      <span className="petal p1" aria-hidden="true"></span>
+      <span className="petal p2" aria-hidden="true"></span>
+      <span className="petal p3" aria-hidden="true"></span>
+      <span className="petal p4" aria-hidden="true"></span>
+      <span className="petal p5" aria-hidden="true"></span>
+      <span className="petal p6" aria-hidden="true"></span>
+      <div className="hero-center">
+        <span className="hero-sparkle" aria-hidden="true">✦</span>
+        <p className="eyebrow eyebrow-pill">Cuidado que transforma sorrisos</p>
         <h1>Seu sorriso merece <em>cuidado</em> em cada detalhe.</h1>
         <p className="lead">Odontologia com atenção, excelência e acolhimento para você sorrir com confiança.</p>
         <div className="hero-actions">
-          <a className="btn" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agende sua avaliação <span aria-hidden="true">↗</span></a>
-          <a className="text-link" href="#especialidades">Conheça nossos cuidados <span aria-hidden="true">↓</span></a>
+          <a className="btn btn-dark" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agende sua avaliação <span aria-hidden="true">↗</span></a>
+          <a className="btn btn-glass" href="#especialidades">Conheça nossos cuidados <span aria-hidden="true">↓</span></a>
         </div>
         <p className="hero-place"><span className="star" aria-hidden="true">✦</span> Jardim Vila Carrão · São Paulo</p>
       </div>
-      <div className="hero-visual" aria-hidden="false">
-        <div className="circle rose" aria-hidden="true"></div>
-        <div className="circle mintc" aria-hidden="true"></div>
-        <figure className="hero-card" style={{margin: '0 auto'}}>
-          <img src="/assets/logo-lardie.jpg" alt="Lardie Odontologia" />
-          <figcaption>Excelência e cuidado<br /><strong>em cada sorriso.</strong></figcaption>
-        </figure>
-      </div>
+      <p className="hero-foot">ODONTOLOGIA • ESTÉTICA • BEM-ESTAR</p>
     </div>
-    <p className="hero-foot">ODONTOLOGIA • ESTÉTICA • BEM-ESTAR</p>
   </section>
 
   
@@ -158,7 +157,7 @@ export default function Page() {
 
   
   <section className="cta">
-    <div className="container reveal">
+    <div className="cta-panel reveal">
       <p className="eyebrow">Vamos conversar?</p>
       <h2>Seu próximo sorriso <em style={{color: 'var(--mint-2)'}}>começa com uma conversa.</em></h2>
       <p>Entre em contato com a equipe Lardie e consulte os horários disponíveis.</p>
