@@ -486,3 +486,5 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
 .whats-float:hover{background:var(--teal-dark)}
 .mobile-bar a:first-child{background:var(--petrol)}
 ::selection{background:#BFE0D2;color:var(--petrol)}
+.hero-photo{width:100%;height:210px;object-fit:cover;border-radius:16px;margin-top:18px}
+.logo-card{padding:28px 28px 24px}
