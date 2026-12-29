@@ -1,9 +1,6 @@
-import Ink from "./Ink";
-
 export default function Footer({ variant = "home" }) {
   return (
     <footer className="site">
-      <Ink />
       <div className="container footer-in">
         <span className="flogo">LARDIE ODONTOLOGIA</span>
         <span className="copy">
