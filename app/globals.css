@@ -444,3 +444,5 @@ body{color:var(--ink)}
 .strip .item:nth-child(2) .item-link{color:var(--mint-2)}
 .strip .item:nth-child(3) .item-link{color:#F2A7BB}
 .strip .item-link:hover{text-decoration:underline}
+
+header.site{background:rgba(242,248,244,.96)}

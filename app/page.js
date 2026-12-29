@@ -18,7 +18,7 @@ export default function Page() {
           <a className="btn" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lardie%20Odontologia.%20%F0%9F%98%8A" target="_blank" rel="noopener">Agende sua avaliação <span aria-hidden="true">↗</span></a>
           <a className="text-link" href="#especialidades">Conheça nossos cuidados <span aria-hidden="true">↓</span></a>
         </div>
-        <div className="badges"><span className="badge">✦ Avaliação pelo WhatsApp</span><span className="badge">6 especialidades</span><span className="badge">Jardim Vila Carrão</span></div>
+        <div className="badges"><span className="badge">✦ Avaliação pelo WhatsApp</span><span className="badge">6 especialidades</span><span className="badge">Atendimento acolhedor</span></div>
         <p className="hero-place"><span className="star" aria-hidden="true">✦</span> Jardim Vila Carrão · São Paulo</p>
       </div>
       <div className="hero-visual" aria-hidden="false">
