@@ -312,7 +312,7 @@ h1 em,h2 em{font-family:"Caveat",cursive;font-style:normal;font-weight:700;font-
 
 /* Rodapé com wordmark gigante */
 footer.site{position:relative;overflow:hidden;padding-bottom:0;margin-top:14px}
-.footer-word{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(6rem,17vw,15rem);line-height:.78;letter-spacing:.08em;text-align:center;color:rgba(191,224,210,.13);transform:translateY(18%);pointer-events:none;user-select:none;margin-top:26px}
+.footer-word{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(6rem,17vw,15rem);line-height:.78;letter-spacing:.08em;text-align:center;color:rgba(191,224,210,.13);transform:translateY(6%);pointer-events:none;user-select:none;margin-top:26px}
 
 @media (max-width:900px){
   .strip-in{grid-template-columns:1fr}
