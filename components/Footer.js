@@ -13,6 +13,7 @@ export default function Footer({ variant = "home" }) {
           <a href="/tecnologia-lardie">Tecnologia Lardie</a>
         )}
       </div>
+      <div className="footer-word" aria-hidden="true">LARDIE</div>
     </footer>
   );
 }
