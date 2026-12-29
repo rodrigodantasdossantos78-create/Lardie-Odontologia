@@ -14,7 +14,8 @@ export default function Header({ variant = "home" }) {
         <div className="container header-in">
           <a className="brand" href="/" aria-label="Voltar ao site da Lardie Odontologia">
             <img src="/assets/logo-lardie.jpg" alt="Logo da Lardie Odontologia" />
-            <span className="bname">
+            <span className="spark" aria-hidden="true">✦</span>
+          <span className="bname">
               <strong>LARDIE</strong>
               <span>ODONTOLOGIA</span>
             </span>
@@ -24,7 +25,7 @@ export default function Header({ variant = "home" }) {
           </a>
           {variant === "tecnologia" && (
             <a
-              className="btn btn-outline header-cta"
+              className="btn header-cta"
               style={{ display: "inline-flex" }}
               href={WHATSAPP}
               target="_blank"
@@ -43,6 +44,7 @@ export default function Header({ variant = "home" }) {
       <div className="container header-in">
         <a className="brand" href="/" aria-label="Lardie Odontologia — início">
           <img src="/assets/logo-lardie.jpg" alt="Logo da Lardie Odontologia" />
+          <span className="spark" aria-hidden="true">✦</span>
           <span className="bname">
             <strong>LARDIE</strong>
             <span>ODONTOLOGIA</span>
@@ -63,7 +65,7 @@ export default function Header({ variant = "home" }) {
           <a href="#contato">Contato</a>
         </nav>
         <a
-          className="btn btn-outline header-cta"
+          className="btn header-cta"
           href={WHATSAPP}
           target="_blank"
           rel="noopener"
