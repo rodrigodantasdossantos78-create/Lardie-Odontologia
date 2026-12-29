@@ -72,7 +72,7 @@ export default function Ink() {
         b.y += b.driftY;
         const grow = 1 - Math.pow(b.life, 2);
         const radius = b.r + (b.maxR - b.r) * grow;
-        const alpha = 0.62 * Math.sin(Math.PI * Math.min(1, b.life * 1.15));
+        const alpha = 0.5 * Math.sin(Math.PI * Math.min(1, b.life * 1.15));
         const [r, g, bl] = b.color;
         const grad = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, radius);
         grad.addColorStop(0, `rgba(${r},${g},${bl},${alpha})`);
