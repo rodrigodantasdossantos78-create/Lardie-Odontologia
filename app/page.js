@@ -157,6 +157,35 @@ export default function Page() {
   </section>
 
   
+  <section className="section faq" id="perguntas">
+    <div className="container faq-in">
+      <div className="faq-head reveal">
+        <p className="eyebrow">Perguntas frequentes</p>
+        <h2>Dúvidas <em>comuns</em></h2>
+        <p>Não achou sua pergunta? Chama a gente no WhatsApp que respondemos rapidinho.</p>
+        <a className="btn" href="https://wa.me/5511958432800?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Lardie%20Odontologia." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+      </div>
+      <div className="accordion reveal">
+        <details open>
+          <summary>Como agendo uma avaliação?<span className="acc-btn" aria-hidden="true"></span></summary>
+          <p>Pelo WhatsApp (11) 95843-2800. É só tocar em qualquer botão de agendamento do site que a conversa já abre com a mensagem pronta.</p>
+        </details>
+        <details>
+          <summary>Onde fica a clínica?<span className="acc-btn" aria-hidden="true"></span></summary>
+          <p>Na Rua Manuel Mourato, 54 — Jardim Vila Carrão, São Paulo – SP. No fim da página tem o mapa com o caminho.</p>
+        </details>
+        <details>
+          <summary>Quais especialidades vocês atendem?<span className="acc-btn" aria-hidden="true"></span></summary>
+          <p>Clínica geral, ortodontia, implantes, estética, próteses e endodontia — tudo no mesmo lugar, com plano de tratamento integrado.</p>
+        </details>
+        <details>
+          <summary>Posso tirar dúvidas antes de agendar?<span className="acc-btn" aria-hidden="true"></span></summary>
+          <p>Pode. Manda sua dúvida no WhatsApp ou pelo Instagram @lardieodontologia que a equipe responde.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section className="cta">
     <div className="container reveal">
       <p className="eyebrow">Vamos conversar?</p>

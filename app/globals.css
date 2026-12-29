@@ -331,3 +331,48 @@ footer.site .footer-in,footer.site .footer-word{position:relative;z-index:1}
 .footer-word{background-image:radial-gradient(250px circle at var(--mx,50%) var(--my,120%),rgba(191,224,210,.95),rgba(232,106,146,.65) 45%,transparent 72%),linear-gradient(rgba(191,224,210,.13),rgba(191,224,210,.13));-webkit-background-clip:text;background-clip:text;color:transparent;transition:none}
 
 /* tinta interativa ativa */
+
+/* ============================================================
+   Estilo lilac-meadow/rose adaptado + elementos shadcn:
+   nav fina de vidro fosco, bento claro/escuro, acordeão FAQ,
+   badges. Cores Lardie: menta/teal/petróleo/rosa.
+   ============================================================ */
+/* Navegação fina frosted glass */
+header.site{top:0;padding:0;background:rgba(242,248,244,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(31,122,114,.10)}
+.header-in{max-width:1160px;background:transparent;border:0;border-radius:0;box-shadow:none;min-height:64px;padding:0 8px}
+.brand .spark{color:#E86A92;font-size:1.15rem;line-height:1}
+.brand img{width:44px;height:36px}
+nav.main{gap:38px;margin:0 auto}
+nav.main a{position:relative;font-size:.9rem;padding:8px 2px}
+nav.main a::after{content:"";position:absolute;left:50%;bottom:0;width:5px;height:5px;border-radius:50%;background:#E86A92;transform:translateX(-50%) scale(0);transition:transform .25s}
+nav.main a:hover::after{transform:translateX(-50%) scale(1)}
+.header-cta{background:var(--petrol);padding:11px 24px;font-size:.9rem}
+.header-cta:hover{background:var(--teal-dark)}
+.back-link{margin-left:auto}
+
+/* Hero degradê menta -> branco com sopro rosa */
+.hero .hero-in{background:radial-gradient(520px circle at 92% 0%,rgba(247,227,234,.9),transparent 60%),linear-gradient(180deg,#DDF0E8,#EFF7F2 45%,#FBFDFC)}
+.container{max-width:1160px}
+
+/* Bento de diferenciais: claro + escuros */
+.strip-in{max-width:1160px}
+.strip .item{border:0;box-shadow:none}
+.strip .item:first-child{background:linear-gradient(150deg,#E7F3EC,#F9E8EE)}
+.strip .item:nth-child(2),.strip .item:nth-child(3){background:var(--petrol)}
+.strip .item:nth-child(2) h3,.strip .item:nth-child(3) h3{color:#fff}
+.strip .item:nth-child(2) p,.strip .item:nth-child(3) p{color:rgba(233,244,239,.78)}
+
+/* FAQ acordeão estilo shadcn */
+.faq-in{display:grid;grid-template-columns:minmax(0,38%) minmax(0,62%);gap:56px;align-items:start}
+.faq-head p{margin:20px 0 28px}
+.accordion details{border-bottom:1px solid rgba(31,122,114,.16)}
+.accordion summary{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:22px 4px;color:var(--petrol);font-weight:600;font-size:1.02rem}
+.accordion summary::-webkit-details-marker{display:none}
+.accordion .acc-btn{flex:none;width:34px;height:34px;border-radius:50%;background:#E7F3EC;color:var(--teal-dark);display:grid;place-items:center;font-weight:500;transition:background .25s,transform .25s}
+.accordion .acc-btn::before{content:"+"}
+.accordion details[open] .acc-btn{background:#F9E8EE;color:#C44E78;transform:rotate(45deg)}
+.accordion details p{margin:0;padding:0 54px 24px 4px}
+@media (max-width:900px){
+  .faq-in{grid-template-columns:1fr;gap:32px}
+  nav.main{top:64px;left:12px;right:12px}
+}
