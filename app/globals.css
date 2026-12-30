@@ -491,3 +491,14 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
 
 /* Barra de navegação usando as pontas da tela */
 .header-in{max-width:none;width:100%;padding:0 clamp(20px,3vw,48px)}
+
+/* Seleção do formulário em chips bonitos */
+.lead-form{flex-direction:column;align-items:stretch;gap:18px;border-radius:28px;padding:26px;max-width:640px}
+.lead-form input{width:100%;border:1px solid rgba(20,54,61,.14);border-radius:999px;padding:14px 20px}
+.lead-opts{border:0;padding:0;margin:0}
+.lead-opts legend{font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(233,244,239,.85);margin-bottom:12px;padding:0}
+.lead-chips{display:flex;flex-wrap:wrap;gap:9px}
+.lead-chip{border:1px solid rgba(191,224,210,.5);background:rgba(255,255,255,.08);color:#E9F4EF;border-radius:999px;padding:10px 18px;font:inherit;font-size:.94rem;font-weight:500;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.lead-chip:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.lead-chip.is-on{background:#fff;color:var(--petrol);border-color:#fff;font-weight:700;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.lead-form button[type="submit"]{align-self:flex-start}

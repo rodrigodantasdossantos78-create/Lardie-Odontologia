@@ -26,7 +26,6 @@ export default function Page() {
         <div className="circle mintc" aria-hidden="true"></div>
         <figure className="hero-card" style={{margin: '0 auto'}}>
           <img src="/assets/logo-lardie.jpg" alt="Lardie Odontologia" />
-          <img loading="lazy" decoding="async" className="hero-photo" src="/assets/recepcao.jpg" alt="Recepção da Lardie Odontologia" />
           <figcaption>Excelência e cuidado<br /><strong>em cada sorriso.</strong></figcaption>
         </figure>
       </div>
