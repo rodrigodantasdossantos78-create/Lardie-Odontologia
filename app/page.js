@@ -225,7 +225,7 @@ export default function Page() {
         </div>
       </div>
       <div className="video-wrap reveal">
-        <video controls preload="metadata" poster="/assets/recepcao.jpg" aria-label="Vídeo de apresentação da clínica Lardie">
+        <video autoPlay muted loop playsInline preload="auto" poster="/assets/recepcao.jpg" aria-label="Vídeo de apresentação da clínica Lardie">
           <source src="/assets/video-clinica.mp4" type="video/mp4" />
           Seu navegador não suporta a reprodução de vídeo.
         </video>
