@@ -523,3 +523,13 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
   .hero-visual{order:-1}
   .hero .hero-in{gap:36px;padding-top:40px}
 }
+
+/* Informações na horizontal, ocupando menos espaço */
+@media (max-width:900px){
+  .badges{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .badges::-webkit-scrollbar{display:none}
+  .badge{flex:0 0 auto;white-space:nowrap}
+  .strip-in{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:none}
+  .strip-in::-webkit-scrollbar{display:none}
+  .strip .item{flex:0 0 82%;scroll-snap-align:start}
+}
