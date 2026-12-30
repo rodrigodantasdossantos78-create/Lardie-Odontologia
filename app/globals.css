@@ -506,3 +506,14 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
 /* Hero aberto, sem card */
 .hero{padding:0}
 .hero .hero-in{max-width:none;margin:0;border:0;border-radius:0;background:linear-gradient(160deg,#F4FAF7,#EAF4EF 55%,#E2EFE7);padding:clamp(56px,7vw,96px) clamp(20px,4vw,64px)}
+
+/* Formulário refinado */
+.lead-form{background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.28);margin:34px auto 0;text-align:left}
+.lead-opts legend{color:var(--petrol);opacity:.65}
+.lead-chip{background:#EFF6F2;border-color:rgba(20,54,61,.12);color:var(--petrol)}
+.lead-chip:hover{background:#E2EFE7}
+.lead-chip.is-on{background:var(--petrol);color:#fff;border-color:var(--petrol)}
+.lead-chip.is-on::before{content:"✓ "}
+.lead-form input:focus{outline:2px solid var(--teal);outline-offset:1px}
+.lead-form button[type="submit"]{align-self:stretch;width:100%;background:var(--teal);color:#fff;border:0;border-radius:999px;padding:16px 24px;font:inherit;font-weight:700;cursor:pointer;transition:background .2s}
+.lead-form button[type="submit"]:hover{background:var(--teal-dark)}
