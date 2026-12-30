@@ -502,3 +502,7 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
 .lead-chip:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
 .lead-chip.is-on{background:#fff;color:var(--petrol);border-color:#fff;font-weight:700;box-shadow:0 10px 24px rgba(0,0,0,.18)}
 .lead-form button[type="submit"]{align-self:flex-start}
+
+/* Hero aberto, sem card */
+.hero{padding:0}
+.hero .hero-in{max-width:none;margin:0;border:0;border-radius:0;background:linear-gradient(160deg,#F4FAF7,#EAF4EF 55%,#E2EFE7);padding:clamp(56px,7vw,96px) clamp(20px,4vw,64px)}
