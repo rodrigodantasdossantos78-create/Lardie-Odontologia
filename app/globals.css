@@ -544,3 +544,13 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
   .lead-chip{padding:9px 14px;font-size:.88rem;white-space:nowrap}
   .lead-form button[type="submit"]{width:auto;flex:0 0 auto;padding:14px 22px;white-space:nowrap}
 }
+
+/* Seleção elegante no formulário */
+.lead-select{position:relative;flex:1}
+.lead-select select{width:100%;appearance:none;-webkit-appearance:none;border:1px solid rgba(20,54,61,.14);background:#EFF6F2;color:var(--petrol);border-radius:999px;padding:14px 44px 14px 20px;font:inherit;font-weight:600;cursor:pointer}
+.lead-select select:focus{outline:2px solid var(--teal);outline-offset:1px}
+.lead-chevron{position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--teal-dark);pointer-events:none;font-size:1rem}
+@media (min-width:901px){
+  .lead-form{max-width:860px}
+  .lead-form input{flex:1}
+}
