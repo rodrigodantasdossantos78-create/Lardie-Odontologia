@@ -533,3 +533,14 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
   .strip-in::-webkit-scrollbar{display:none}
   .strip .item{flex:0 0 82%;scroll-snap-align:start}
 }
+
+/* Formulário na horizontal no computador */
+@media (min-width:901px){
+  .lead-form{flex-direction:row;align-items:center;max-width:1120px;gap:16px;padding:18px 22px;border-radius:999px}
+  .lead-form input{flex:0 1 210px;width:auto}
+  .lead-opts{flex:1}
+  .lead-opts legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .lead-chips{flex-wrap:nowrap;justify-content:center}
+  .lead-chip{padding:9px 14px;font-size:.88rem;white-space:nowrap}
+  .lead-form button[type="submit"]{width:auto;flex:0 0 auto;padding:14px 22px;white-space:nowrap}
+}
