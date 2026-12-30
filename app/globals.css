@@ -488,3 +488,6 @@ h1 em,h2 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
 ::selection{background:#BFE0D2;color:var(--petrol)}
 .hero-photo{width:100%;height:210px;object-fit:cover;border-radius:16px;margin-top:18px}
 .logo-card{padding:28px 28px 24px}
+
+/* Barra de navegação usando as pontas da tela */
+.header-in{max-width:none;width:100%;padding:0 clamp(20px,3vw,48px)}
