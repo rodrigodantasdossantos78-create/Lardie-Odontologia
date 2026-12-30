@@ -29,22 +29,30 @@ export default function LeadForm() {
         value={nome}
         onChange={(e) => setNome(e.target.value)}
       />
-      <label className="sr-only" htmlFor="lead-procura">
-        O que você procura
-      </label>
-      <select
-        id="lead-procura"
-        value={procura}
-        onChange={(e) => setProcura(e.target.value)}
-      >
-        <option value="uma avaliação">Avaliação</option>
-        <option value="uma limpeza">Limpeza</option>
-        <option value="um clareamento">Clareamento</option>
-        <option value="um implante">Implante</option>
-        <option value="um aparelho">Aparelho</option>
-        <option value="tratamento de canal">Canal</option>
-        <option value="uma prótese">Prótese</option>
-      </select>
+      <fieldset className="lead-opts">
+        <legend>O que você procura?</legend>
+        <div className="lead-chips">
+          {[
+            ["uma avaliação", "Avaliação"],
+            ["uma limpeza", "Limpeza"],
+            ["um clareamento", "Clareamento"],
+            ["um implante", "Implante"],
+            ["um aparelho", "Aparelho"],
+            ["tratamento de canal", "Canal"],
+            ["uma prótese", "Prótese"],
+          ].map(([valor, rotulo]) => (
+            <button
+              key={valor}
+              type="button"
+              className={procura === valor ? "lead-chip is-on" : "lead-chip"}
+              aria-pressed={procura === valor}
+              onClick={() => setProcura(valor)}
+            >
+              {rotulo}
+            </button>
+          ))}
+        </div>
+      </fieldset>
       <button type="submit">Agendar pelo WhatsApp ↗</button>
     </form>
   );
